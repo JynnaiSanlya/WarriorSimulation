@@ -1,0 +1,67 @@
+{
+  "shield_soldier": {
+    "name": "盾兵",
+    "type": "shield_soldier",
+    "max_health": 100,
+    "attack": 5,
+    "defense": 15,
+    "speed": 2,
+    "attack_range": 1,
+    "attack_speed": 1.0,
+    "special_skill": "举盾防御",
+    "cost": 100,
+    "description": "防御型单位，拥有高防御力和生命值，适合作为前排肉盾"
+  },
+  "spear_soldier": {
+    "name": "矛兵",
+    "type": "spear_soldier",
+    "max_health": 80,
+    "attack": 10,
+    "defense": 8,
+    "speed": 3,
+    "attack_range": 2,
+    "attack_speed": 1.2,
+    "special_skill": "长矛冲刺",
+    "cost": 150,
+    "description": "近战攻击型单位，对骑兵有克制作用"
+  },
+  "archer": {
+    "name": "弓兵",
+    "type": "archer",
+    "max_health": 60,
+    "attack": 8,
+    "defense": 3,
+    "speed": 2,
+    "attack_range": 5,
+    "attack_speed": 0.8,
+    "special_skill": "散射箭",
+    "cost": 200,
+    "description": "远程攻击单位，适合在后排提供火力支援"
+  },
+  "chariot_soldier": {
+    "name": "战车兵",
+    "type": "chariot_soldier",
+    "max_health": 120,
+    "attack": 15,
+    "defense": 10,
+    "speed": 4,
+    "attack_range": 3,
+    "attack_speed": 1.5,
+    "special_skill": "战车冲撞",
+    "cost": 300,
+    "description": "机动性强的冲击单位，适合突破敌方防线"
+  },
+  "cavalry": {
+    "name": "骑兵",
+    "type": "cavalry",
+    "max_health": 70,
+    "attack": 12,
+    "defense": 6,
+    "speed": 5,
+    "attack_range": 1,
+    "attack_speed": 1.8,
+    "special_skill": "冲锋",
+    "cost": 250,
+    "description": "高机动性单位，适合快速突击和追击"
+  }
+}

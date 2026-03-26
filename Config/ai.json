@@ -1,0 +1,27 @@
+{
+  "players": [
+    {
+      "id": 1,
+      "name": "AI玩家1",
+      "strategy": "api_based",
+      "difficulty": "medium"
+    },
+    {
+      "id": 2,
+      "name": "AI玩家2",
+      "strategy": "api_based",
+      "difficulty": "medium"
+    }
+  ],
+  "api_config": {
+    "base_url": "https://api.example.com/v1",
+    "model_name": "qwen-plus",
+    "api_key": "your_api_key_here",
+    "timeout": 30,
+    "max_tokens": 1000,
+    "temperature": 0.7,
+    "top_p": 0.95
+  },
+  "decision_cooldown": 2.0,
+  "vision_range": 10
+}

@@ -1,0 +1,9 @@
+{
+  "fps": 60,
+  "initial_resources": 1000,
+  "map_width": 100,
+  "map_height": 100,
+  "vision_range": 10,
+  "max_units_per_player": 50,
+  "game_mode": "ai_vs_ai"
+}
